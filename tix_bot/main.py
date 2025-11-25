@@ -20,8 +20,6 @@ class UserData:
         self.sent_email = sent_email
 
 users_to_process = [
-    # UserData('Idunnuoluwa', 'Abimbola', 'abimbsthefirst@gmail.com', '8014382554', 'buffaloservicesng@gmail.com'),
-# UserData('Chiamaka', 'Ibeh', 'ibehchiamaka60@gmail.com', '8014382554','buffaloservicesng@gmail.com'),
 UserData('Idunnuoluwa', 'Abimbola', 'idunnu.ab@gmail.com', '8014382554','buffaloservicesng@gmail.com'),
 UserData('Idunnuoluwa', 'Abimbola', 'thecoder.co@gmail.com', '8014382554','buffaloservicesng@gmail.com'),
 UserData('Idunnuoluwa', 'Abimbola', 'idunnuoluwa.ab@gmail.com', '8014382554','buffaloservicesng@gmail.com'),
