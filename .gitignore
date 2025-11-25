@@ -1,0 +1,10 @@
+# Environment
+.venv/
+config.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS-specific
+.DS_Store
