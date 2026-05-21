@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-start = "tix_bot.main:start"
+start = "tix_bot.telegram:start"
 
 [build-system]
 requires = ["hatchling"]
